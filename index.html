@@ -13,21 +13,33 @@
   <body>
     <header class="site-header" aria-label="頁首導覽">
       <a class="brand" href="#top" aria-label="活動報名平台首頁">
+        <span class="brand-mark" aria-hidden="true"
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="3" y="5" width="18" height="16" rx="2" />
+            <path d="M16 3v4M8 3v4M3 11h18M9 16l2 2 4-4" /></svg
+        ></span>
         <span>活動報名平台</span>
       </a>
       <nav class="nav-links" aria-label="主要導覽">
         <a href="#features">平台功能</a>
+        <a href="#activity-types">活動類型</a>
         <a href="#flow">報名流程</a>
         <a href="#operations">營運事項</a>
-        <a href="#fees">費用退款</a>
+        <a href="#fees">費用與退款</a>
       </nav>
     </header>
 
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-backdrop"></div>
         <div class="hero-content">
-          <p class="eyebrow">行動發展部</p>
+          <p class="eyebrow">Event Registration Platform</p>
           <h1 id="hero-title">
             <span>活動報名平台</span>
           </h1>
@@ -43,42 +55,120 @@
 
         <div class="feature-grid">
           <article class="feature-card">
-            <span class="icon-shell" aria-hidden="true">1</span>
+            <span class="icon-shell" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="9" cy="8" r="3" />
+                <path
+                  d="M3 21v-2a6 6 0 0 1 12 0v2M16 4a3 3 0 0 1 0 6M21 21v-2a6 6 0 0 0-3-5"
+                /></svg
+            ></span>
             <h3>雙軌報名機制</h3>
             <p>
               支援 udn 會員與非會員同時報名，也可依活動需求只開放其中一種方式。
             </p>
           </article>
           <article class="feature-card">
-            <span class="icon-shell" aria-hidden="true">2</span>
+            <span class="icon-shell" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 5h12M10 3v2M7 5c0 6 4 9 7 11M14 5c0 6-4 9-8 12M13 21l4-10 4 10M15 17h4"
+                /></svg
+            ></span>
             <h3>支援中英雙語內容</h3>
             <p>
               同時設定中、英文版本的活動資訊與問卷，參加者能自由切換語系，享有流暢的雙語體驗。
             </p>
           </article>
           <article class="feature-card">
-            <span class="icon-shell" aria-hidden="true">3</span>
+            <span class="icon-shell" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"
+                /></svg
+            ></span>
             <h3>活動主動通知</h3>
             <p>
-              可依報名階段寄送 Email 或簡訊，通知報名者付款事項、審核結果與活動資訊。
+              可依報名階段寄送 Email
+              或簡訊，通知報名者付款事項、審核結果與活動資訊。
             </p>
           </article>
           <article class="feature-card">
-            <span class="icon-shell" aria-hidden="true">4</span>
+            <span class="icon-shell" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="4" y="4" width="16" height="18" rx="2" />
+                <path d="M9 4V2h6v2M8 10h8M8 14h8M8 18h5" /></svg
+            ></span>
             <h3>報名名單管理</h3>
             <p>
               查看報名資訊、審核資格、編輯報名者資料、安排簡訊發送並匯出完整名單。
             </p>
           </article>
           <article class="feature-card">
-            <span class="icon-shell" aria-hidden="true">5</span>
+            <span class="icon-shell" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5M8 12l3 3 6-6"
+                /></svg
+            ></span>
             <h3>現場報到</h3>
             <p>
-              掃描 QR Code 或手動輸入報到序號，快速檢視姓名、報到次數與內部備註。
+              掃描 QR Code
+              或手動輸入報到序號，快速檢視姓名、報到次數與內部備註。
             </p>
           </article>
           <article class="feature-card">
-            <span class="icon-shell" aria-hidden="true">6</span>
+            <span class="icon-shell" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M4 3v17h17M8 15v-4M13 15V7M18 15V4" /></svg
+            ></span>
             <h3>活動追蹤</h3>
             <p>
               支援 GA、FB Pixel、GTM
@@ -88,9 +178,13 @@
         </div>
       </section>
 
-      <section class="section soft-band" aria-labelledby="activity-types-title">
+      <section
+        class="section soft-band"
+        id="activity-types"
+        aria-labelledby="activity-types-title"
+      >
         <div class="section-heading">
-          <p class="section-kicker">Activity Types</p>
+          <p class="section-kicker">活動類型</p>
           <h2 id="activity-types-title">支援免費、付費與銷售活動</h2>
         </div>
         <div class="type-lanes">
@@ -116,8 +210,8 @@
 
       <section class="section" id="flow" aria-labelledby="flow-title">
         <div class="section-heading">
-          <p class="section-kicker">Workflow</p>
-          <h2 id="flow-title">報名流程</h2>
+          <p class="section-kicker">報名流程</p>
+          <h2 id="flow-title">用戶報名步驟</h2>
         </div>
         <ol class="flow-list">
           <li>
@@ -148,7 +242,9 @@
             <span>4</span>
             <div>
               <h3>等待資格審核（依活動設定）</h3>
-              <p>若活動啟用資格審核，送出申請後需等待審核結果，通過後依通知進行後續流程。</p>
+              <p>
+                若活動啟用資格審核，送出申請後需等待審核結果，通過後依通知進行後續流程。
+              </p>
             </div>
           </li>
           <li>
@@ -163,7 +259,8 @@
             <div>
               <h3>收到報名完成通知</h3>
               <p>
-                報名完成後，依活動設定收到 Email 或簡訊通知，並可查詢報名資訊與取得 QR Code。
+                報名完成後，依活動設定收到 Email
+                或簡訊通知，並可查詢報名資訊與取得 QR Code。
               </p>
             </div>
           </li>
@@ -179,7 +276,7 @@
         aria-labelledby="operations-title"
       >
         <div class="copy-block">
-          <p class="section-kicker">其他事項</p>
+          <p class="section-kicker">營運事項</p>
           <h2 id="operations-title">活動舉辦、金流與退款相關作業</h2>
           <p>
             首次使用、活動申請、付費活動、簡訊功能、退款與撥款皆有對應行政流程。
@@ -222,11 +319,16 @@
 
       <section class="section soft-band" id="fees" aria-labelledby="fees-title">
         <div class="section-heading">
-          <p class="section-kicker">Fee & Refund</p>
-          <h2 id="fees-title">費用與退款重點</h2>
+          <p class="section-kicker">費用與退款</p>
+          <h2 id="fees-title">費用資訊與退款規範</h2>
         </div>
 
-        <div class="fee-table-wrap">
+        <div
+          class="fee-table-wrap"
+          role="region"
+          aria-label="費用明細，可左右捲動"
+          tabindex="0"
+        >
           <table class="fee-table">
             <thead>
               <tr>
@@ -273,7 +375,8 @@
                 <td>退款手續費</td>
                 <td>$30</td>
                 <td>
-                  線下付款退款匯至報名者銀行帳戶；30 元費用僅適用於臺灣銀行帳戶。
+                  線下付款退款匯至報名者銀行帳戶；30
+                  元費用僅適用於臺灣銀行帳戶。
                 </td>
               </tr>
             </tbody>
@@ -283,7 +386,9 @@
         <div class="refund-panel">
           <h3>退款規範摘要</h3>
           <div class="refund-grid">
-            <p>交易完成後約需 1 至 2 日，方可辦理退款，實際時間依交易時間而定。</p>
+            <p>
+              交易完成後約需 1 至 2 日，方可辦理退款，實際時間依交易時間而定。
+            </p>
             <p>
               線上付款之交易 60 天內可於平台線上退款，超過 60 天一律線下退款。
             </p>
@@ -291,36 +396,38 @@
               線下付款之交易一律採線下退款，需由用戶提供退款文件並由營運單位發起電子公文。
             </p>
             <p>
-              行動發展部於每週五及每月月底執行退款；如有緊急需求，請以 Email 告知。
+              行動發展部於每週五及每月月底執行退款；如有緊急需求，請以 Email
+              告知。
             </p>
           </div>
         </div>
 
-        <p class="fine-print">
-          其他費用如稅金、衍生費用依實際發生金額計算。
-        </p>
+        <p class="fine-print">其他費用如稅金、衍生費用依實際發生金額計算。</p>
       </section>
-
     </main>
 
-      <footer class="closing-band" aria-labelledby="contact-title">
-        <h3 class="contact-heading" id="contact-title">CONTACT</h3>
-        <div class="contact-grid">
-          <article>
-            <h3>李芳瑩</h3>
-            <ul>
-              <li>aileenlee@udngroup.com</li>
-              <li>分機 3351</li>
-            </ul>
-          </article>
-          <article>
-            <h3>呂宥嫻</h3>
-            <ul>
-              <li>sophie.lu@udngroup.com</li>
-              <li>分機 6137</li>
-            </ul>
-          </article>
-        </div>
-      </footer>
+    <footer class="closing-band" aria-labelledby="contact-title">
+      <h3 class="contact-heading" id="contact-title">CONTACT</h3>
+      <div class="contact-grid">
+        <article>
+          <h3>李芳瑩</h3>
+          <ul>
+            <li>
+              <a href="mailto:aileenlee@udngroup.com">aileenlee@udngroup.com</a>
+            </li>
+            <li>分機 3351</li>
+          </ul>
+        </article>
+        <article>
+          <h3>呂宥嫻</h3>
+          <ul>
+            <li>
+              <a href="mailto:sophie.lu@udngroup.com">sophie.lu@udngroup.com</a>
+            </li>
+            <li>分機 6137</li>
+          </ul>
+        </article>
+      </div>
+    </footer>
   </body>
 </html>
